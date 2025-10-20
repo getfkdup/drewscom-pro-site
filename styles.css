@@ -36,3 +36,15 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 .drawer{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;z-index:40}.drawer.open{display:block}
 .panel{position:absolute;right:0;top:0;width:min(80%,360px);height:100%;background:#0e1a2e;padding:20px;border-left:1px solid var(--line)}
 .panel a{display:block;padding:10px 4px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)} .close{background:transparent;color:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+
+
+/* --- Bigger Header Overrides --- */
+header.site { padding: 18px 0; background: rgba(5, 10, 18, 0.9); }
+.nav { padding: 14px 0; }
+.brand img { height: 60px; }
+.brand .name { font-size: 1.85rem; font-weight: 900; letter-spacing: 0.8px; }
+.navlinks a { font-size: 1.05rem; }
+@media (max-width: 859px){
+  .brand img { height: 54px; }
+  .brand .name { font-size: 1.6rem; }
+}

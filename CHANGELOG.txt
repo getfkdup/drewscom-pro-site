@@ -1,0 +1,1 @@
+2025-10-20: Increased header size (padding, logo height, brand text size) and nav link size.
