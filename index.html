@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drewscom — Security • Cameras • LED • Automation</title>
+  <meta name="description" content="Drewscom: professional installation of security systems, cameras, custom LED lighting, and home automation.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="logo-badge.png">
+</head>
+<body>
+  <header class="site">
+    <div class="container nav">
+      <div class="brand">
+        <img src="logo-badge.png" alt="Drewscom badge logo" onerror="this.src='logo-3d.png'">
+        <div class="name">Drewscom</div>
+      </div>
+      <nav class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="cta">Get a Quote</a>
+      </nav>
+      <button class="menu-btn">Menu</button>
+    </div>
+  </header>
+
+  <div class="drawer" aria-hidden="true">
+    <div class="panel">
+      <button class="close">Close</button>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="kicker">Professional Tradesman • Tech‑Grade Installs</span>
+      <h1>Security, Cameras, LED & Automation — Done Right.</h1>
+      <p class="lead">Clean, reliable installs with electric‑blue precision. Serving St. Louis metro and nearby.</p>
+      <div class="badges">
+        <span class="badge">Licensed & Insured</span>
+        <span class="badge">Wired & Wireless</span>
+        <span class="badge">Smart Home Integration</span>
+      </div>
+      <a class="cta" href="#contact">Book a Free Walkthrough</a>
+      <button class="cta secondary" onclick="document.querySelector('#pricing').scrollIntoView({behavior:'smooth'})">See Packages</button>
+    </div>
+  </section>
+
+  <section id="services" class="section services container">
+    <h2>Services</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🔒</div>
+        <h3>Security Systems</h3>
+        <p>Panels, door/window sensors, motion & glass break — with app control and optional monitoring.</p>
+        <ul>
+          <li>Hardwired & wireless solutions</li>
+          <li>Clean labeling & documentation</li>
+          <li>24/7 monitoring integration</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="icon">📸</div>
+        <h3>Cameras</h3>
+        <p>4K/2K IP & Wi‑Fi cameras, NVRs, and smart notifications. Exterior weatherproof mounting and neat cabling.</p>
+      </article>
+      <article class="card">
+        <div class="icon">💡</div>
+        <h3>Custom LED Lighting</h3>
+        <p>Accent, cove, stair, under‑cabinet, and exterior architectural lighting — tuned and automated.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🏠</div>
+        <h3>Home Automation</h3>
+        <p>Hubs, voice control, scenes, and dashboards. Apple Home, Google, Alexa, Z‑Wave, Zigbee, Thread, Matter.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="work" class="section container">
+    <h2>Recent Work</h2>
+    <p class="lead">A few example layouts (replace with your project photos later).</p>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+      <img class="card" src="logo-3d.png" alt="3D logo render placeholder">
+      <img class="card" src="logo-badge.png" alt="Badge logo placeholder">
+      <img class="card" src="hero.jpg" alt="Background texture placeholder">
+    </div>
+  </section>
+
+  <section id="pricing" class="section pricing container">
+    <h2>Packages</h2>
+    <div class="grid tiers">
+      <article class="card">
+        <h3>Basic</h3>
+        <div class="price">$599–$899</div>
+        <ul>
+          <li>Up to 3 cameras or 1 panel + 4 sensors</li>
+          <li>Wireless where possible</li>
+          <li>App setup & 1 scene</li>
+          <li>90‑day workmanship warranty</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Pro</h3>
+        <div class="price">$999–$1,699</div>
+        <ul>
+          <li>4–6 cameras or 1 panel + 8 sensors</li>
+          <li>Mixed wired/wireless + neat cabling</li>
+          <li>LED accent zone included</li>
+          <li>1‑year workmanship warranty</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Elite</h3>
+        <div class="price">$1,799–$3,400+</div>
+        <ul>
+          <li>8+ cameras, full alarm, or whole‑home LED</li>
+          <li>Conduit & attic/soffit runs</li>
+          <li>Custom automations & dashboards</li>
+          <li>Annual checkup included</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2>Why Drewscom</h2>
+    <table class="table">
+      <tr><th>What you get</th><th>What it means</th></tr>
+      <tr><td>Job‑site cleanliness</td><td>Drop cloths, vacuum, tidy cable paths</td></tr>
+      <tr><td>Pro‑grade hardware</td><td>Reliable, upgradable, supported gear</td></tr>
+      <tr><td>Clear documentation</td><td>Labeled zones, admin codes, QR sheet</td></tr>
+      <tr><td>Local support</td><td>St. Louis based, real phone number</td></tr>
+    </table>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2>Get a Free Walkthrough</h2>
+    <div class="split">
+      <form id="contact-form" class="form card" aria-label="Contact form">
+        <label for="name">Name</label>
+        <input class="input" id="name" name="name" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input class="input" id="email" type="email" name="email" placeholder="name@email.com" required>
+        <label for="phone">Phone</label>
+        <input class="input" id="phone" name="phone" placeholder="(314) 555‑1234">
+        <label for="message">What can we install?</label>
+        <textarea class="input" id="message" name="message" rows="5" placeholder="e.g., 4 exterior cameras, door/window sensors, under‑cabinet LEDs" required></textarea>
+        <button class="cta" type="submit">Send Email</button>
+      </form>
+      <div class="card">
+        <h3>Quick Links</h3>
+        <p><a href="#services">Services</a> · <a href="#work">Work</a> · <a href="#pricing">Pricing</a></p>
+        <h3>Social</h3>
+        <p><a href="#">Facebook</a> • <a href="#">Instagram</a> • <a href="#">Google Business</a></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="sticky-actions">
+    <a href="tel:+13142832503">Call</a>
+    <a href="sms:+13142832503">Text</a>
+    <a href="#contact">Quote</a>
+  </div>
+
+  <footer>
+    <div class="container cols">
+      <div>
+        <img src="logo-badge.png" alt="" height="32" onerror="this.src='logo-3d.png'">
+        <p>Security • Cameras • LED • Automation — Drewscom</p>
+      </div>
+      <div><strong>Service Area</strong><br>Florissant, Hazelwood, Ferguson, St. Charles, St. Louis City & County</div>
+      <div><strong>Hours</strong><br>Mon–Sat 8am–6pm • Emergencies by request</div>
+    </div>
+    <div class="container" style="margin-top:10px">
+      <small>© <span id="year"></span> Drewscom. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+
+:root{
+  --bg:#0b1424; --panel:#0f1d33; --panel-2:#0b1628;
+  --text:#eef5ff; --muted:#a8bad4; --line:rgba(255,255,255,.10);
+  --blue:#2f83ff; --blue-2:#7db0ff; --white:#ffffff; --shadow:0 12px 28px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box} html,body{margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:linear-gradient(180deg,#0a1220,var(--bg));line-height:1.6}
+img{max-width:100%;height:auto} a{color:var(--blue)} a:hover{text-decoration:underline}
+.container{width:min(1100px,92%);margin:0 auto}
+header.site{position:sticky;top:0;z-index:20;background:rgba(5,10,18,.75);backdrop-filter:saturate(130%) blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px}.brand img{height:40px}.brand .name{font-weight:800;letter-spacing:.6px}
+.navlinks{display:none;gap:14px}.navlinks a{color:var(--text)} .menu-btn{background:transparent;border:1px solid var(--line);color:var(--text);padding:8px 10px;border-radius:10px}
+@media(min-width:860px){.navlinks{display:flex}.menu-btn{display:none}}
+.cta{background:var(--blue);color:#fff;padding:10px 14px;border-radius:10px;border:none;font-weight:800;box-shadow:var(--shadow);cursor:pointer}
+.cta.secondary{background:transparent;border:1px solid var(--line)}
+.hero{background:url('hero.jpg') center/cover no-repeat;position:relative;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,18,.15),rgba(5,10,18,.78));z-index:0}
+.hero-inner{position:relative;z-index:1;padding:72px 0}
+.kicker{color:var(--blue-2);text-transform:uppercase;font-weight:800;letter-spacing:.7px;font-size:12px}
+h1{font-size:clamp(32px,6vw,56px);margin:10px 0}.lead{color:var(--muted);font-size:clamp(16px,2.6vw,20px);max-width:60ch}
+.section{padding:48px 0}
+.card{background:linear-gradient(180deg,var(--panel),var(--panel-2));border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:18px}.services .grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card .icon{font-size:26px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}.badge{background:rgba(125,176,255,.10);border:1px solid rgba(125,176,255,.25);color:#d9e7ff;padding:6px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:900px){.split{grid-template-columns:1.2fr .8fr}}
+.pricing .tiers{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.price{font-size:30px;font-weight:900;color:#cfe1ff}
+.table{width:100%;border-collapse:collapse;font-size:14px}.table th,.table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}.table th{color:#cfe1ff}
+.form{display:grid;gap:12px}.input,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(8,14,24,.6);color:var(--text)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px} small{color:#9fb4d4}
+.sticky-actions{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(12,19,32,.9);border:1px solid var(--line);border-radius:999px;display:flex;gap:8px;padding:6px;z-index:50;box-shadow:var(--shadow)}
+.sticky-actions a,.sticky-actions button{display:inline-block;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#fff;text-decoration:none}
+@media(min-width:860px){.sticky-actions{display:none}}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;z-index:40}.drawer.open{display:block}
+.panel{position:absolute;right:0;top:0;width:min(80%,360px);height:100%;background:#0e1a2e;padding:20px;border-left:1px solid var(--line)}
+.panel a{display:block;padding:10px 4px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)} .close{background:transparent;color:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
